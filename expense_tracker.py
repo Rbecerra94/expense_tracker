@@ -1,3 +1,7 @@
+#Expense Tracker
+# Built by Robert Becerra
+#A command line app to log and track personal expenses
+
 expenses = []
 
 def add_expense():
